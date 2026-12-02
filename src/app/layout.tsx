@@ -24,12 +24,16 @@ export const viewport: Viewport = {
 };
 
 
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
 
   verification: {
-    google: "Pks3RNXPMWEebifWGWQhqP7xTUvElPfBTkkyTpRuHMoI",
+    google: "ks3RNXPMWEebifWGWQhqP7xTUvElPfBTkkyTpRuHMoI",
   },
+
+  // Keep all your existing metadata below unchanged.
+
 
   title: {
     default: `${personalInfo.name} — ${personalInfo.title}`,
