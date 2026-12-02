@@ -23,8 +23,14 @@ export const viewport: Viewport = {
   ],
 };
 
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
+
+  verification: {
+    google: "Pks3RNXPMWEebifWGWQhqP7xTUvElPfBTkkyTpRuHMoI",
+  },
+
   title: {
     default: `${personalInfo.name} — ${personalInfo.title}`,
     template: `%s | ${personalInfo.name}`,
@@ -77,6 +83,7 @@ export const metadata: Metadata = {
   },
   category: "technology",
 };
+
 
 const jsonLd = {
   "@context": "https://schema.org",
