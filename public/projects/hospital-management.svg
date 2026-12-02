@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Hospital Management System preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="48" y="48" width="704" height="404" rx="16" fill="#27272a" fill-opacity="0.55"/>
+  <rect x="80" y="88" width="180" height="24" rx="6" fill="#34d399" fill-opacity="0.8"/>
+  <rect x="80" y="132" width="280" height="12" rx="4" fill="#52525b"/>
+  <rect x="80" y="156" width="220" height="12" rx="4" fill="#3f3f46"/>
+  <rect x="80" y="220" width="640" height="180" rx="12" fill="#18181b" fill-opacity="0.8"/>
+  <rect x="104" y="244" width="140" height="100" rx="8" fill="#34d399" fill-opacity="0.25"/>
+  <rect x="264" y="244" width="140" height="100" rx="8" fill="#14b8a6" fill-opacity="0.2"/>
+  <rect x="424" y="244" width="140" height="100" rx="8" fill="#0d9488" fill-opacity="0.18"/>
+</svg>

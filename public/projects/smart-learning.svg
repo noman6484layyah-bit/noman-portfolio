@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Smart Learning Platform preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="48" y="48" width="704" height="404" rx="16" fill="#27272a" fill-opacity="0.55"/>
+  <rect x="80" y="88" width="200" height="24" rx="6" fill="#818cf8" fill-opacity="0.85"/>
+  <rect x="80" y="132" width="320" height="12" rx="4" fill="#52525b"/>
+  <rect x="80" y="220" width="190" height="150" rx="12" fill="#312e81" fill-opacity="0.45"/>
+  <rect x="290" y="220" width="190" height="150" rx="12" fill="#4338ca" fill-opacity="0.35"/>
+  <rect x="500" y="220" width="190" height="150" rx="12" fill="#4c1d95" fill-opacity="0.3"/>
+</svg>
