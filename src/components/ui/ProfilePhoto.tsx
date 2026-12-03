@@ -33,6 +33,7 @@ export function ProfilePhoto() {
             priority
             sizes="(max-width: 1024px) 256px, 320px"
             className="object-cover"
+            style={{ objectPosition: "50% 25%" }}
             onError={() => setFailed(true)}
           />
         )}
